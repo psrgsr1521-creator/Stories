@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Origin Stories | Startup Journeys</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7f2;
+    color: #203027;
+}
+
+header {
+    background: #172820;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    color: #d7f36a;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #d7f36a;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #dce9ca, #edf2e4);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #789d32;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #172820;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #789d32;
+}
+
+.stories {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.search {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    margin: 0 auto 35px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #789d32;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.category {
+    display: inline-block;
+    background: #e8f0d9;
+    color: #607d25;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.about {
+    background: #e5edda;
+    padding: 75px 15%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.submit {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #172820;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #789d32;
+}
+
+footer {
+    background: #172820;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about {
+        padding: 50px 8%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Origin Stories.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#stories">Stories</a>
+        <a href="#about">About</a>
+        <a href="#submit">Submit</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Every Big Company<br>Has a <span>Small Beginning.</span></h1>
+
+    <p>
+        Discover how the world's biggest startups started from scratch,
+        faced challenges, overcame failures and achieved success.
+    </p>
+
+    <a href="#stories" class="btn">Explore Stories ↓</a>
+</section>
+
+<section class="stories" id="stories">
+
+    <h2 class="section-title">Startup Stories</h2>
+
+    <p class="section-description">
+        Behind every successful company is a story of struggle.
+    </p>
+
+    <input
+        type="text"
+        class="search"
+        id="search"
+        placeholder="Search startup stories..."
+    >
+
+    <div class="story-container" id="storyContainer">
+
+        <div class="card">
+            <span class="category">Technology</span>
+            <h3>Airbnb</h3>
+            <p><b>Founders:</b> Brian Chesky, Joe Gebbia and Nathan Blecharczyk</p>
+            <p><b>Beginning:</b> Started by renting air mattresses in their apartment when they needed money for rent.</p>
+            <p><b>Challenges:</b> Finding investors, building trust and convincing people to rent rooms from strangers.</p>
+            <p><b>Lesson:</b> Start small and solve real problems.</p>
+        </div>
+
+        <div class="card">
+            <span class="category">Technology</span>
+            <h3>Amazon</h3>
+            <p><b>Founder:</b> Jeff Bezos</p>
+            <p><b>Beginning:</b> Started as an online bookstore in 1994.</p>
+            <p><b>Challenges:</b> Building customer trust, managing growth and competing with established retailers.</p>
+            <p><b>Lesson:</b> Focus on customers and think long-term.</p>
+        </div>
+
+        <div class="card">
+            <span class="category">Consumer</span>
+            <h3>boAt</h3>
+            <p><b>Founders:</b> Aman Gupta and Sameer Mehta</p>
+            <p><b>Beginning:</b> Built an Indian consumer electronics brand focused on affordable and stylish audio products.</p>
+            <p><b>Challenges:</b> Establishing a new brand and understanding consumer preferences.</p>
+            <p><b>Lesson:</b> Understand your target audience.</p>
+        </div>
+
+        <div class="card">
+            <span class="category">Finance</span>
+            <h3>Razorpay</h3>
+            <p><b>Founders:</b> Harshil Mathur and Shashank Kumar</p>
+            <p><b>Beginning:</b> Started to make online payments easier for Indian businesses.</p>
+            <p><b>Challenges:</b> Building reliable payment infrastructure and earning business trust.</p>
+            <p><b>Lesson:</b> Solve problems that businesses actually face.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <h2>Our Mission</h2>
+
+    <p>
+        We believe every entrepreneur has a story worth telling.
+        Our mission is to share the real journeys of startups,
+        including their beginnings, failures, struggles,
+        breakthroughs and achievements.
+        We want to inspire the next generation of entrepreneurs.
+    </p>
+
+</section>
+
+<section class="submit" id="submit">
+
+    <h2 class="section-title">Share a Startup Story</h2>
+
+    <p class="section-description">
+        Know an inspiring startup journey? Share it with us.
+    </p>
+
+    <form id="storyForm">
+
+        <input type="text" id="startup"
+        placeholder="Startup Name" required>
+
+        <input type="text" id="founder"
+        placeholder="Founder Name" required>
+
+        <select id="category" required>
+            <option value="">Select Category</option>
+            <option>Technology</option>
+            <option>Consumer</option>
+            <option>Finance</option>
+            <option>Education</option>
+            <option>Healthcare</option>
+            <option>Other</option>
+        </select>
+
+        <textarea id="beginning"
+        placeholder="How did the startup begin?"
+        required></textarea>
+
+        <textarea id="challenge"
+        placeholder="What challenges did it face?"
+        required></textarea>
+
+        <textarea id="lesson"
+        placeholder="What lessons can we learn?"></textarea>
+
+        <button type="submit">Publish Story</button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Origin Stories. All Rights Reserved.</p>
+    <p>Real Beginnings. Real Struggles. Real Inspiration.</p>
+</footer>
+
+<script>
+
+// SEARCH FUNCTION
+
+const search = document.getElementById("search");
+
+search.addEventListener("input", function() {
+
+    const value = search.value.toLowerCase();
+
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card) {
+
+        const content = card.textContent.toLowerCase();
+
+        card.style.display =
+            content.includes(value) ? "block" : "none";
+
+    });
+
+});
+
+
+// SUBMIT STORY FUNCTION
+
+const form = document.getElementById("storyForm");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const startup = document.getElementById("startup").value;
+    const founder = document.getElementById("founder").value;
+    const category = document.getElementById("category").value;
+    const beginning = document.getElementById("beginning").value;
+    const challenge = document.getElementById("challenge").value;
+    const lesson = document.getElementById("lesson").value;
+
+    const card = document.createElement("div");
+    card.className = "card";
+
+    function addText(tag, text) {
+        const element = document.createElement(tag);
+        element.textContent = text;
+        card.appendChild(element);
+    }
+
+    const categoryElement = document.createElement("span");
+    categoryElement.className = "category";
+    categoryElement.textContent = category;
+    card.appendChild(categoryElement);
+
+    addText("h3", startup);
+    addText("p", "Founder: " + founder);
+    addText("p", "Beginning: " + beginning);
+    addText("p", "Challenges: " + challenge);
+    addText("p", "Lesson: " + lesson);
+
+    document.getElementById("storyContainer").prepend(card);
+
+    alert("Story published successfully!");
+
+    form.reset();
+
+    search.value = "";
+
+});
+
+</script>
+
+</body>
+</html>
